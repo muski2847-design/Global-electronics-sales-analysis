@@ -62,6 +62,8 @@ FROM yearly_revenue;
 - Built a calculated column for customer segmentation directly in DAX
 - Designed an interactive dashboard with 4 slicers (Date, Category, Country, Gender)
 
+- Dashboard Screenshot : Dashboard.1.png
+
 ## 📈 Key Insights
 
 - **$55.8M total revenue** with a **58.6% profit margin** across **62,884 orders**
