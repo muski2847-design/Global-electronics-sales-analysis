@@ -62,7 +62,7 @@ FROM yearly_revenue;
 - Built a calculated column for customer segmentation directly in DAX
 - Designed an interactive dashboard with 4 slicers (Date, Category, Country, Gender)
 
-- Dashboard Screenshot : Dashboard.1.png
+- ![Dashboard Screenshot](Dashboard.1.png)
 
 ## 📈 Key Insights
 
